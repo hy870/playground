@@ -1,0 +1,15 @@
+# Julia
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+deps/
+docs/build/
+docs/site/
+
+# Environments
+.julia/
+
+# Editors and OS
+.DS_Store
+Thumbs.db
+.vscode/
